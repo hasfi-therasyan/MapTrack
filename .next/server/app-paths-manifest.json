@@ -1,0 +1,6 @@
+{
+  "/api/assets/route": "app/api/assets/route.js",
+  "/page": "app/page.js",
+  "/api/analytics/route": "app/api/analytics/route.js",
+  "/api/assets/map/route": "app/api/assets/map/route.js"
+}
